@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f5">
+  <title>Will You Be Mine? 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="ambient" aria-hidden="true" id="ambient"></div>
+
+  <div class="music-control">
+    <button id="musicBtn" class="music-btn" type="button" aria-label="Putar musik">
+      ♫ <span id="musicLabel">Putar musik</span>
+    </button>
+    <audio id="bgMusic" src="assets/music.mp3" loop preload="none"></audio>
+  </div>
+
+  <main class="app-shell">
+
+    <header class="topbar">
+      <div class="brand"><span class="brand-heart">♥</span> little confession</div>
+      <div class="progress-wrap">
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <span id="progressText">1 / 5</span>
+      </div>
+    </header>
+
+    <section class="page active" id="page-0">
+      <div class="card hero-card">
+        <div class="eyebrow">a special message for you</div>
+
+        <div class="bear-scene" aria-label="Beruang membawa bunga">
+          <div class="sparkle s1">✦</div>
+          <div class="sparkle s2">✧</div>
+
+          <div class="bear">
+            <div class="ear left"></div>
+            <div class="ear right"></div>
+
+            <div class="bear-face">
+              <span class="eye e1"></span>
+              <span class="eye e2"></span>
+              <span class="blush b1"></span>
+              <span class="blush b2"></span>
+              <span class="nose"></span>
+              <span class="mouth"></span>
+            </div>
+
+            <div class="bear-body"></div>
+            <div class="bear-arm"></div>
+          </div>
+
+          <div class="bouquet">
+            <span>🌷</span><span>🌼</span><span>🌷</span><i>✿</i>
+          </div>
+
+          <div class="ground-shadow"></div>
+        </div>
+
+        <h1>Hai, kamu!<br><span>Aku punya sesuatu...</span></h1>
+
+        <p class="subtitle">
+          Ada hal yang ingin aku sampaikan dari hati.
+        </p>
+
+        <button class="primary-btn" data-next="1">
+          Aku mau dengar 💗
+        </button>
+
+        <p class="tiny-note">jangan ketawa ya, aku agak malu hehe</p>
+      </div>
+    </section>
+
+    <section class="page" id="page-1">
+      <div class="card message-card">
+        <div class="sticker">🐻‍❄️</div>
+        <div class="eyebrow">sebelum aku bilang...</div>
+
+        <h2 class="typing-heading" id="introText"></h2>
+
+        <p class="subtitle">
+          Aku harap kamu mau membaca sampai selesai.
+          Ada sesuatu yang benar-benar ingin aku sampaikan.
+        </p>
+
+        <div class="mini-doodle">♡　✧　♡</div>
+
+        <div class="button-row">
+          <button class="soft-btn" data-back="0">← Kembali</button>
+          <button class="primary-btn" data-next="2">
+            Baca suratnya 💌
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="page-2">
+      <div class="card letter-card">
+        <div class="eyebrow">surat kecil untuk seseorang yang spesial</div>
+
+        <div class="envelope-wrap" id="envelopeWrap">
+          <div class="envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-heart">♥</div>
+          </div>
+        </div>
+
+        <h2 class="letter-title">A Letter From My Heart 💌</h2>
+
+        <div class="letter-content">
+          <p>Hai, kamu. ❤️</p>
+
+          <p>
+            Sebenarnya aku sudah cukup lama ingin menyampaikan
+            sesuatu, tapi selalu bingung bagaimana cara memulainya.
+          </p>
+
+          <p>
+            Aku senang bisa mengenal kamu. Senang ketika kita
+            ngobrol, bercanda, dan berbagi cerita.
+          </p>
+
+          <p>
+            Entah sejak kapan, kehadiran kamu mulai terasa
+            berbeda. Ada perasaan nyaman yang perlahan tumbuh
+            dan ternyata lebih dari sekadar rasa kagum.
+          </p>
+
+          <p>
+            Aku nggak tahu apakah kamu merasakan hal yang sama,
+            tapi kali ini aku ingin mencoba jujur.
+          </p>
+
+          <p class="highlight">
+            Aku suka sama kamu. Aku ingin mengenal kamu lebih
+            dekat, bukan hanya sebagai teman, tetapi sebagai
+            seseorang yang punya tempat spesial di hati aku.
+          </p>
+
+          <p>
+            Aku memang nggak bisa menjanjikan hubungan yang
+            selalu sempurna. Tapi aku ingin belajar memahami,
+            menghargai, menjaga kepercayaan, dan tumbuh bersama.
+          </p>
+
+          <p>
+            Jadi, dengan segala keberanian yang berhasil aku
+            kumpulkan...
+          </p>
+
+          <p class="highlight">
+            Maukah kamu menjadi pacarku? 🥺❤️
+          </p>
+
+          <p>
+            Apa pun jawabanmu, aku akan tetap menghargainya.
+            Terima kasih sudah meluangkan waktu untuk membaca
+            surat kecil ini.
+          </p>
+
+          <p>With love, seseorang yang menyukaimu. 💗</p>
+        </div>
+
+        <div class="button-row">
+          <button class="soft-btn" data-back="1">← Kembali</button>
+          <button class="primary-btn" data-next="3">
+            Jawab pertanyaanku 💗
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="page-3">
+      <div class="card question-card">
+        <div class="question-art">💐</div>
+
+        <div class="eyebrow">one little question...</div>
+
+        <h2>Will you be my girlfriend? 🥺💗</h2>
+
+        <p class="subtitle">
+          Aku sudah mengungkapkan perasaanku.
+          Sekarang aku ingin mendengar jawabanmu.
+        </p>
+
+        <div class="choice-buttons">
+          <button class="yes-btn" id="yesBtn">
+            IYA, AKU MAU! ❤️
+          </button>
+
+          <button class="no-btn" id="noBtn">
+            MAAF, BELUM BISA 🥺
+          </button>
+        </div>
+
+        <button class="back-link" data-back="2">
+          ← Aku mau baca suratnya lagi
+        </button>
+      </div>
+    </section>
+
+    <section class="page" id="page-4">
+      <div class="card ending-card">
+        <div class="ending-emoji" id="endingEmoji">💗</div>
+
+        <div class="eyebrow" id="endingEyebrow">
+          sebuah awal yang indah
+        </div>
+
+        <h2 id="endingTitle">YEAYYYY!!! 🥳❤️</h2>
+
+        <p class="ending-copy" id="endingCopy">
+          Terima kasih sudah menerima perasaanku.
+          Semoga kita bisa menciptakan banyak cerita indah,
+          saling memahami, dan menjaga satu sama lain.
+        </p>
+
+        <div class="ending-decoration">
+          ♡ ✧ 🌷 ✧ ♡
+        </div>
+
+        <button class="primary-btn" id="replayBtn">
+          Ulangi dari awal ↻
+        </button>
+      </div>
+    </section>
+
+    <footer>
+      buatan iki <span>♥</span>
+    </footer>
+
+  </main>
+
+  <div id="celebrationLayer" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
